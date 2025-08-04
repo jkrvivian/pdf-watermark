@@ -1,0 +1,5 @@
+# PDF processing library for reading and writing PDF files
+PyPDF2==3.0.1
+
+# Library for generating PDF documents with graphics and text
+reportlab==4.2.2
